@@ -6,7 +6,7 @@ A RESTful API built with JAX-RS(Jersey 2.41) and Grizzly Http Server for managin
 
 ## Tech Stack
 
-- Java 11
+- Java 17
 - JAX-RS (Jersey 2.41)
 - Grizzly HTTP Server
 - Jackson (JSON serialization)
@@ -14,7 +14,7 @@ A RESTful API built with JAX-RS(Jersey 2.41) and Grizzly Http Server for managin
 
 ## How to Build & Run
 
-1. Clone the repo: `git clone <your-repo-url>`
+1. Clone the repo: `git clone https://github.com/Jinaaaaks/SmartCampusAPI.git`
 2. Open in Apache NetBeans 18
 3. Right click project → Build (downloads all Maven dependencies)
 4. Right click `Main.java` → Run File
